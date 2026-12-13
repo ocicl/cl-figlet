@@ -1,0 +1,9 @@
+* cl-figlet
+
+A native, portable rewrite of FIGlet.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://github.com/thephoeron/cl-figlet.git           |
+| commit  | 0000000                                                    |
+| systems | cl-figlet                                                 |
+|---------+------------------------------------------------------------|
