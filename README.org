@@ -4,6 +4,6 @@ A native, portable rewrite of FIGlet.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/thephoeron/cl-figlet.git           |
-| commit  | 473965a                                                    |
+| commit  | 7fd943c                                                    |
 | systems | cl-figlet                                                 |
 |---------+------------------------------------------------------------|
